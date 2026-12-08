@@ -1,0 +1,9 @@
+{
+  "name": "gitar-demo-shop",
+  "version": "1.0.0",
+  "description": "Tiny sample project for demonstrating Gitar",
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT"
+}
